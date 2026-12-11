@@ -1,4 +1,4 @@
-# CWSG: Channel-Wise Structure-Guided Perturbations for Zero-Query Black-Box Adversarial Transfer
+# Image Topology Underlies Transferable Adversarial Vulnerability Across Vision Architectures
 
 Official implementation of CWSG, a black-box adversarial attack that requires
 **no queries to the victim model and no surrogate model**. Adversarial examples
